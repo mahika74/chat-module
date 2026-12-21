@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ChatBox</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+    <!-- INTERACTIVE CHATBOX -->
+    <main class="chat-app">
+        <aside class="sidebar">
+            <h2 class="brand">ChatBox</h2>
+
+            <input
+                id="contactSearch"
+                class="search-box"
+                type="search"
+                placeholder="Search contacts..."
+                aria-label="Search contacts"
+            >
+
+            <div class="section-heading">
+                <span>MESSAGES</span>
+                <span id="contactCount">3</span>
+            </div>
+
+            <nav id="contactList" class="contact-list" aria-label="Contacts"></nav>
+            <p id="noContacts" class="no-contacts" hidden>No contacts found.</p>
+
+            <div class="sidebar-footer">
+                <div class="my-avatar">M</div>
+                <div>
+                    <strong>My Account</strong>
+                    <small>Available</small>
+                </div>
+            </div>
+        </aside>
+
+        <section class="chat-main" aria-label="Chat conversation">
+            <header class="chat-header">
+                <div class="avatar-wrapper">
+                    <div id="chatAvatar" class="chat-avatar">A</div>
+                    <span id="onlineIndicator" class="online-indicator"></span>
+                </div>
+
+                <div class="chat-user">
+                    <h1 id="chatName">Alex Johnson</h1>
+                    <p id="chatStatus">Online</p>
+                </div>
+
+                <button id="clearChatButton" class="clear-button" type="button">
+                    Clear chat
+                </button>
+            </header>
+
+            <div id="messages" class="messages" aria-live="polite" aria-label="Messages">
+                <div class="date-divider">TODAY</div>
+                <div id="messageList" class="message-list"></div>
+                <div id="typingIndicator" class="typing-indicator" hidden>
+                    <span class="typing-dots"><i></i><i></i><i></i></span>
+                    <span id="typingName">Alex is typing...</span>
+                </div>
+            </div>
+
+            <form id="chatForm" class="message-input-area" autocomplete="off">
+                <input
+                    id="messageInput"
+                    class="message-input"
+                    type="text"
+                    placeholder="Type a message..."
+                    maxlength="500"
+                    aria-label="Type a message"
+                    required
+                >
+                <button class="send-button" type="submit">Send</button>
+            </form>
+        </section>
+    </main>
+
+
+    <!-- THREE CSS POSITIONING EXAMPLES -->
+    <section class="position-demo" aria-label="CSS positioning examples">
+
+        <h2>Static Positioning</h2>
+        <div class="static-box">I am a Static Box</div>
+
+        <h2>Relative Positioning</h2>
+        <div class="relative-box">I am a Relative Box</div>
+
+        <h2>Absolute Positioning</h2>
+        <div class="absolute-parent">
+            <h3>Parent Box</h3>
+            <div class="absolute-box">I am an Absolute Box</div>
+        </div>
+
+    </section>
+
+</body>
+</html>
